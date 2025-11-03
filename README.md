@@ -109,10 +109,4 @@ Fork this repo and submit a pull request to improve functionality, documentation
 
 ---
 
-## 📄 License
-
-This project is licensed under the **MIT License** — see the [LICENSE](LICENSE) file for details.
-
----
-
 > Built with ❤️ to deliver a scalable, secure, and automated subscription management experience.
