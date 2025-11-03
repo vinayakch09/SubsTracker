@@ -93,15 +93,6 @@ The API ensures:
 
 ---
 
-## 📈 Future Improvements
-
-* Add analytics for subscription metrics
-* Implement role-based access control (RBAC)
-* Introduce webhook support for third-party integrations
-* Build an admin dashboard interface
-
----
-
 ## 🧑‍💻 Contributing
 
 Contributions are always welcome!
